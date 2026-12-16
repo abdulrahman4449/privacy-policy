@@ -29,16 +29,17 @@ in a calendar, being reminded before each shift, and swapping shifts with a coll
 app does with your information.</p>
 
 <p><strong>In short:</strong> SmartShift has no accounts and no server of its own. Your schedule stays on your iPhone.
-The only time anything leaves it is when you choose to swap shifts with a colleague, through your own iCloud account,
-or choose to copy your shifts into Apple Calendar.</p>
+Something leaves it only when you choose to: to swap shifts with a colleague through your own iCloud account, to copy
+your shifts into Apple Calendar, or to have a schedule read by Claude with your own API key.</p>
 
 <h2>1. What stays on your iPhone</h2>
 <ul>
 <li><strong>Your shifts and shift types</strong>, and the history of changes to them.</li>
 <li><strong>Your profile:</strong> your name in English and Arabic, which the app uses to find your row in the
 department schedule and shows to a colleague during a swap.</li>
-<li><strong>Schedules you import:</strong> the PDF or photo you choose is read on your iPhone to find your shifts.
-A copy of the file is kept only if you turn on that option in Settings.</li>
+<li><strong>Schedules you import:</strong> the PDF or photo you choose is read on your iPhone to find your shifts,
+unless you choose "Read with Claude" (section 4). A copy of the file is kept only if you turn on that option in
+Settings.</li>
 <li><strong>Your settings</strong>, such as reminder times and the alarm tone.</li>
 </ul>
 <p>This information is stored in the app's own storage on your iPhone and in the space it shares with its own
@@ -61,36 +62,47 @@ swap session is deleted when it is closed. This information is held by Apple und
 <a href="https://www.apple.com/legal/privacy/">Apple's privacy policy</a>; the developer of SmartShift cannot see it.
 If you never make or open a swap link, nothing is shared.</p>
 
-<h2>4. Apple Calendar</h2>
+<h2>4. Reading a schedule with Claude (optional)</h2>
+<p>SmartShift can also read a schedule with Claude, an AI model made by Anthropic. This is off until you save your own
+Anthropic API key in Settings → Cloud reading; the key is kept in your iPhone's Keychain and is never sent to the
+developer. Each time you choose "Read with Claude", the app asks first, then sends the page you picked, as it is,
+directly from your iPhone to Anthropic. A department schedule usually holds your colleagues' names as well as yours,
+so only use this if you are allowed to share the schedule.</p>
+<p>The page is handled by Anthropic under your API key's terms and
+<a href="https://www.anthropic.com/legal/privacy">Anthropic's privacy policy</a>. The app does not log the page or the
+reply, and the developer cannot see either. You can delete the saved key in Settings at any time.</p>
+
+<h2>5. Apple Calendar</h2>
 <p>If you turn on "Add shifts to Apple Calendar", your shifts are copied into a calendar named SmartShift on your
 iPhone. If your Apple Calendar syncs with iCloud or another account, that calendar syncs the way your other calendars
 do. Turning the option off stops the copying.</p>
 
-<h2>5. Reminders, alarms, Live Activities and widgets</h2>
+<h2>6. Reminders, alarms, Live Activities and widgets</h2>
 <p>Shift reminders, alarms, Live Activities and widgets are made by the app on your iPhone, using permissions you
 grant. Nothing about them is sent anywhere.</p>
 
-<h2>6. What SmartShift does not do</h2>
+<h2>7. What SmartShift does not do</h2>
 <ul>
 <li>No account or sign-in.</li>
 <li>No advertising and no advertising identifiers.</li>
 <li>No analytics, tracking or third-party software development kits.</li>
-<li>No sale or sharing of your information.</li>
+<li>No sale of your information, and no sharing beyond what you choose above.</li>
 <li>No location, contacts, microphone or health data.</li>
 </ul>
 
-<h2>7. Keeping and deleting your information</h2>
-<p>Your information stays on your iPhone until you delete it in the app or delete the app, which removes it.
+<h2>8. Keeping and deleting your information</h2>
+<p>Your information stays on your iPhone until you remove it in the app (for example with "Undo this import",
+"Delete all imported files" or "Delete key") or delete the app, which removes it all.
 Swap sessions in iCloud are deleted when they are closed. Shifts copied to Apple Calendar stay in that calendar until
 you delete them or the calendar.</p>
 
-<h2>8. Children</h2>
+<h2>9. Children</h2>
 <p>SmartShift is a work tool and is not directed at children.</p>
 
-<h2>9. Changes to this policy</h2>
+<h2>10. Changes to this policy</h2>
 <p>If this policy changes, the date at the top changes with it. The current version is always the one on this page.</p>
 
-<h2>10. Contact</h2>
+<h2>11. Contact</h2>
 <p>Questions about this policy: <a href="mailto:a.t.a.h2006@gmail.com">a.t.a.h2006@gmail.com</a></p>
 </section>
 
@@ -104,15 +116,16 @@ you delete them or the calendar.</p>
 المناوبات مع زميلك. توضح هذه السياسة ما يفعله التطبيق بمعلوماتك.</p>
 
 <p><strong>باختصار:</strong> لا يحتاج SmartShift إلى حساب، وليس له خادم خاص. يبقى جدولك على جهازك، ولا يخرج منه شيء
-إلا إذا اخترت تبديل مناوبة مع زميلك عبر حساب iCloud الخاص بك، أو اخترت نسخ مناوباتك إلى تقويم Apple.</p>
+إلا باختيارك: لتبديل مناوبة مع زميلك عبر حساب iCloud الخاص بك، أو لنسخ مناوباتك إلى تقويم Apple، أو لقراءة جدول
+بواسطة Claude بمفتاح API الخاص بك.</p>
 
 <h2>1. ما يبقى على جهازك</h2>
 <ul>
 <li><strong>مناوباتك وأنواعها</strong> وسجل التغييرات عليها.</li>
 <li><strong>ملفك الشخصي:</strong> اسمك بالعربية والإنجليزية، ويستخدمه التطبيق للعثور على صفك في جدول القسم، ويظهر
 لزميلك أثناء التبديل.</li>
-<li><strong>الجداول التي تستوردها:</strong> يُقرأ ملف PDF أو الصورة التي تختارها على جهازك لاستخراج مناوباتك، ولا
-تُحفظ نسخة من الملف إلا إذا فعّلت هذا الخيار في الإعدادات.</li>
+<li><strong>الجداول التي تستوردها:</strong> يُقرأ ملف PDF أو الصورة التي تختارها على جهازك لاستخراج مناوباتك، إلا
+إذا اخترت «القراءة باستخدام Claude» (البند 4). ولا تُحفظ نسخة من الملف إلا إذا فعّلت هذا الخيار في الإعدادات.</li>
 <li><strong>إعداداتك</strong> مثل أوقات التذكير ونغمة المنبه.</li>
 </ul>
 <p>تُحفظ هذه المعلومات في مساحة التطبيق على جهازك وفي المساحة التي يشاركها مع أدواته (الويدجت)، ولا تُرسل إلى المطوّر
@@ -132,33 +145,44 @@ you delete them or the calendar.</p>
 Apple بهذه المعلومات وفق <a href="https://www.apple.com/legal/privacy/">سياسة الخصوصية الخاصة بها</a>، ولا يستطيع مطوّر
 التطبيق الاطلاع عليها. وإذا لم تنشئ رابطًا أو تفتحه، فلا يُشارك أي شيء.</p>
 
-<h2>4. تقويم Apple</h2>
+<h2>4. قراءة الجدول بواسطة Claude (اختياري)</h2>
+<p>يمكن لـ SmartShift أيضًا قراءة الجدول بواسطة Claude، وهو نموذج ذكاء اصطناعي من شركة Anthropic. هذه الميزة معطّلة
+حتى تحفظ مفتاح API الخاص بك من Anthropic في الإعدادات ← القراءة السحابية، ويُحفظ المفتاح في سلسلة مفاتيح جهازك
+(Keychain) ولا يُرسل إلى المطوّر. وفي كل مرة تختار فيها «القراءة باستخدام Claude» يطلب التطبيق موافقتك أولًا، ثم يرسل
+الصفحة التي اخترتها كما هي من جهازك مباشرةً إلى Anthropic. وبما أن جدول القسم يحتوي عادةً على أسماء زملائك إلى جانب
+اسمك، فلا تستخدم هذه الميزة إلا إذا كان مسموحًا لك بمشاركة الجدول.</p>
+<p>تتعامل Anthropic مع الصفحة وفق شروط مفتاح API الخاص بك و<a href="https://www.anthropic.com/legal/privacy">سياسة
+الخصوصية الخاصة بها</a>. ولا يسجّل التطبيق الصفحة ولا الرد، ولا يستطيع المطوّر الاطلاع عليهما. ويمكنك حذف المفتاح
+المحفوظ من الإعدادات في أي وقت.</p>
+
+<h2>5. تقويم Apple</h2>
 <p>إذا فعّلت «إضافة المناوبات إلى تقويم Apple»، تُنسخ مناوباتك إلى تقويم باسم SmartShift على جهازك، ويُزامن مثل
 تقاويمك الأخرى إن كانت تتزامن مع iCloud أو حساب آخر. وإيقاف الخيار يوقف النسخ.</p>
 
-<h2>5. التذكيرات والمنبهات والأنشطة المباشرة والويدجت</h2>
+<h2>6. التذكيرات والمنبهات والأنشطة المباشرة والويدجت</h2>
 <p>ينشئها التطبيق على جهازك بالأذونات التي تمنحها، ولا يُرسل عنها شيء إلى أي جهة.</p>
 
-<h2>6. ما لا يفعله SmartShift</h2>
+<h2>7. ما لا يفعله SmartShift</h2>
 <ul>
 <li>لا حساب ولا تسجيل دخول.</li>
 <li>لا إعلانات ولا معرّفات إعلانية.</li>
 <li>لا أدوات تحليل أو تتبّع أو مكتبات من أطراف خارجية.</li>
-<li>لا بيع ولا مشاركة لمعلوماتك.</li>
+<li>لا بيع لمعلوماتك، ولا مشاركة لها إلا بما تختاره كما سبق.</li>
 <li>لا وصول إلى الموقع أو جهات الاتصال أو الميكروفون أو البيانات الصحية.</li>
 </ul>
 
-<h2>7. الاحتفاظ بالمعلومات وحذفها</h2>
-<p>تبقى معلوماتك على جهازك حتى تحذفها من التطبيق أو تحذف التطبيق نفسه. وتُحذف جلسات التبديل في iCloud عند إغلاقها.
+<h2>8. الاحتفاظ بالمعلومات وحذفها</h2>
+<p>تبقى معلوماتك على جهازك حتى تحذفها من التطبيق (مثل «التراجع عن هذا الاستيراد» أو «حذف كل الملفات المستوردة» أو
+«حذف المفتاح») أو تحذف التطبيق نفسه فيُحذف كل شيء. وتُحذف جلسات التبديل في iCloud عند إغلاقها.
 أما المناوبات المنسوخة إلى تقويم Apple فتبقى فيه حتى تحذفها أو تحذف التقويم.</p>
 
-<h2>8. الأطفال</h2>
+<h2>9. الأطفال</h2>
 <p>SmartShift أداة عمل وليس موجهًا للأطفال.</p>
 
-<h2>9. التغييرات على هذه السياسة</h2>
+<h2>10. التغييرات على هذه السياسة</h2>
 <p>إذا تغيّرت هذه السياسة يتغيّر التاريخ في أعلاها، والنسخة المعتمدة هي دائمًا المنشورة في هذه الصفحة.</p>
 
-<h2>10. التواصل</h2>
+<h2>11. التواصل</h2>
 <p>للاستفسار عن هذه السياسة: <a href="mailto:a.t.a.h2006@gmail.com">a.t.a.h2006@gmail.com</a></p>
 </section>
 
